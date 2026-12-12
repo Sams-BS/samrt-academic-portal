@@ -7,6 +7,8 @@ A web-based academic management system designed to simplify and centralize acade
 **Semester:** Spring 2026
 **Group:** 03
 
+> **Note:** This is a group project by Group 03 (see [Team](#team)). The original repository is [SabbiR00009/samrt-academic-portal](https://github.com/SabbiR00009/samrt-academic-portal). This copy keeps its full commit history.
+
 ---
 
 ## Overview
